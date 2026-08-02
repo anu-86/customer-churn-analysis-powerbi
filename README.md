@@ -103,9 +103,17 @@ Customer_Churn_Analysis_Project/
 
 ## 📸 Dashboard Screenshots
 
-(Add dashboard screenshots here after uploading them to GitHub.)
+### Page 1 – Customer Churn Analysis
 
----
+![Customer Churn Analysis](03_Dashboard_Screenshots/01_Customer_Churn_Analysis_Dashboard.png)
+
+### Page 2 – Churn Drivers & Segments
+
+![Churn Drivers & Segments](03_Dashboard_Screenshots/02_Churn_Drivers_And_Segments.png)
+
+### Page 3 – Executive Summary
+
+![Executive Summary](03_Dashboard_Screenshots/03_Executive_Summary_Dashboard.png)
 
 ## 🚀 Skills Demonstrated
 
